@@ -2,14 +2,19 @@
 <html lang="pt-br">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="public/logo.svg" />
+    <link rel="stylesheet" href="src/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/1d6dcd39a1.js" crossorigin="anonymous"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>aguaev</title>
+    <title>Água é vida</title>
   </head>
   <body>
     <header class="header">
       <div class="container">
-        <img src="/public/logo-horizontal.svg" alt="Agua e Vida" class="header__logo" />
+        <img src="public/logo-horizontal.svg" alt="Agua e Vida" class="header__logo" />
         <nav>
           <ul class="header__nav">
             <li><a href="#home">Início</a></li>
@@ -20,6 +25,85 @@
         </nav>
       </div>
     </header>
+    <body>
+      <section>
+        <div class="container">
+          <h1 class="hero-title">Reajuste abusivo da brk</h1>
+          <p class="hero-desc">Um reajuste de 22,03% enquanto bairros ficam sem água<strong> Você também não acha isso justo? Junte-se a luta!</strong></p>
+          <button type="button" class="hero-btn">Quero participar desta luta!</button>
+        </div>
+        <picture>
+          <source media="(min-width: 1280px)" srcset="src/assets/banner-rotativo.png" sizes="">
+          <img src="src/assets/banner-rotativo.png" alt="banner rotativo" class="hero">
+        </picture>
+      </section>
+      <section>
+        <div class="container">
+          <h2 class="title">Calendário de lutas</h2>
+          <p class="txt">Fique por dentro de nossas reuniões</p>
+          <div class="cards">
+            <div class="card">
+              <div class="card__icons">
+                <div class="card__icons-calendar">
+                  <i class="fa-regular fa-calendar"></i>
+                  <p class="card__icons-txt">28 nov</p>
+                </div>
+                <div class="card__icons-hour">
+                  <i class="fa-regular fa-clock"></i>
+                  <p class="card__icons-txt">21h</p>
+                </div></div>
+                <div class="card__infos">
+                  <h3 class="card__infos-title">1º Encontro anual CONSABS</h3>
+                  <p class="card__infos-txt">O conselho das Associações Amigos de Bairro e Entidades Congêneres de Sumaré...</p>
+                </div>
+              <button type="button" class="card__btn">Saiba Mais!</button>
+            </div>
+            <div class="card">
+              <div class="card__icons">
+                <div class="card__icons-calendar">
+                  <i class="fa-regular fa-calendar"></i>
+                  <p class="card__icons-txt">28 nov</p>
+                </div>
+                <div class="card__icons-hour">
+                  <i class="fa-regular fa-clock"></i>
+                  <p class="card__icons-txt">21h</p>
+                </div></div>
+                <div class="card__infos">
+                  <h3 class="card__infos-title">1º Encontro anual CONSABS</h3>
+                  <p class="card__infos-txt">O conselho das Associações Amigos de Bairro e Entidades Congêneres de Sumaré...</p>
+                </div>
+              <button type="button" class="card__btn">Saiba Mais!</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="article">
+        <div class="article__card">
+          <div class="article__card-main">
+            <div class="article__card--img">
+              <img src="" alt="" srcset="">
+              <i class="fa-solid fa-share-nodes"></i>
+            </div>
+            <div class="article__card--info">
+              <div class="article__icon">
+                <div class="article__icon-time">20 min</div>
+              </div>
+              <div class="h3 article__title">Coliformes fecais na Água de Sumaré</div>
+              <p class="article__txt">Uma análise da ARES-PCJ confirmou vestígios de bactérias advindas de dejetos humanos na água das torneiras de Sumaré. A distribuidora BRK, mesmo após 40 dias, da publicação desta notícia, não fez nenhuma mudança para solucionar este problema...</p>
+              <button type="button" class="article__btn">Leia na Integra</button>
+            </div>
+            <div class="article__card--next">
+              <img src="" alt="" srcset="">
+            </div>
+          </div>
+          <div class="article__card-pages"></div>
+        </div>
+        <div class="article__chevron">
+          <i class="fa-solid fa-circle-chevron-right"></i>
+          <i class="fa-solid fa-circle-chevron-left"></i>
+        </div>
+      </section>
+    </body>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

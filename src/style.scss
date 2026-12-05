@@ -5,7 +5,11 @@ html {
     font-size: 62.5%;
     font-family: c.$ff;
 }
-
+a{
+    text-decoration:none;
+    color:c.$txt-color;
+    font:c.$ff-txt-nav;
+}
 .container{
     max-width:128rem;
     width:100%;
@@ -16,16 +20,20 @@ html {
 }
 
 .header{
-    padding:1.2rem 0;
+    padding:1.6rem 0;
     box-sizing:border-box;
     height:7.2rem;
     background-color:c.$color;
     &__logo{
-        width:20rem;
+        width:24rem;
     }
     &__nav{
         display:flex;
         justify-content:space-between;
         align-items:center;
+        gap:4.2rem;
     }
+}
+.hero{
+    width:100%;
 }
