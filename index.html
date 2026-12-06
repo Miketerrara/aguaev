@@ -13,27 +13,30 @@
   </head>
   <body>
     <header class="header">
-      <div class="container">
+      <div class="container flex">
         <img src="public/logo-horizontal.svg" alt="Agua e Vida" class="header__logo" />
         <nav>
           <ul class="header__nav">
             <li><a href="#sobre">Sobre</a></li>
             <li><a href="#servicos">Calendário de Lutas</a></li>
             <li><a href="#contato">Contato</a></li>
-            <li><a href="#denuncia">Canal de Denúncia</a></li>
+            <li><a href="#denuncia"><button class="header__nav--btn">Canal de Denúncia</button></a></li>
           </ul>
         </nav>
       </div>
     </header>
     <body>
       <section>
-        <div class="container">
-          <h1 class="hero-title">Reajuste abusivo da brk</h1>
-          <p class="hero-desc">Um reajuste de 22,03% enquanto bairros ficam sem água<strong> Você também não acha isso justo? Junte-se a luta!</strong></p>
-          <button type="button" class="hero-btn">Quero participar desta luta!</button>
+        <div class="container flex">
+          <div class="hero-info">
+            <h1 class="hero-info__title">Reajuste abusivo da brk</h1>
+            <p class="hero-info__desc">Um reajuste de 22,03% enquanto bairros ficam sem água<strong> Você também não acha isso justo? Junte-se a luta!</strong></p>
+            <button type="button" class="hero-info__btn">Quero participar desta luta!</button>
+          </div>
         </div>
         <picture>
-          <source media="(min-width: 1280px)" srcset="src/assets/banner-rotativo.png" sizes="">
+          <source media="(min-width: 960px)" srcset="src/assets/banner-rotativo.png">
+          <source media="(min-width:320px)" srcset="src/assets/banner-rotativo-380x650px.webp">
           <img src="src/assets/banner-rotativo.png" alt="banner rotativo" class="hero">
         </picture>
       </section>
@@ -42,6 +45,55 @@
           <h2 class="title">Calendário de lutas</h2>
           <p class="txt">Fique por dentro de nossas reuniões</p>
           <div class="cards">
+            <div class="card">
+              <img src="src/assets/13167.jpg" alt="" srcset="" class="card__img">
+              <div class="card__icons">
+                <div class="card__icons-calendar">
+                  <i class="fa-regular fa-calendar"></i>
+                  <p class="card__icons-txt">28 nov</p>
+                </div>
+                <div class="card__icons-hour">
+                  <i class="fa-regular fa-clock"></i>
+                  <p class="card__icons-txt">21h</p>
+                </div></div>
+                <div class="card__infos">
+                  <h3 class="card__infos-title">1º Encontro anual CONSABS</h3>
+                  <p class="card__infos-txt">O conselho das Associações Amigos de Bairro e Entidades Congêneres de Sumaré...</p>
+                </div>
+              <button type="button" class="card__btn">Saiba Mais!</button>
+            </div>
+            <div class="card">
+              <div class="card__icons">
+                <div class="card__icons-calendar">
+                  <i class="fa-regular fa-calendar"></i>
+                  <p class="card__icons-txt">28 nov</p>
+                </div>
+                <div class="card__icons-hour">
+                  <i class="fa-regular fa-clock"></i>
+                  <p class="card__icons-txt">21h</p>
+                </div></div>
+                <div class="card__infos">
+                  <h3 class="card__infos-title">1º Encontro anual CONSABS</h3>
+                  <p class="card__infos-txt">O conselho das Associações Amigos de Bairro e Entidades Congêneres de Sumaré...</p>
+                </div>
+              <button type="button" class="card__btn">Saiba Mais!</button>
+            </div>
+            <div class="card">
+              <div class="card__icons">
+                <div class="card__icons-calendar">
+                  <i class="fa-regular fa-calendar"></i>
+                  <p class="card__icons-txt">28 nov</p>
+                </div>
+                <div class="card__icons-hour">
+                  <i class="fa-regular fa-clock"></i>
+                  <p class="card__icons-txt">21h</p>
+                </div></div>
+                <div class="card__infos">
+                  <h3 class="card__infos-title">1º Encontro anual CONSABS</h3>
+                  <p class="card__infos-txt">O conselho das Associações Amigos de Bairro e Entidades Congêneres de Sumaré...</p>
+                </div>
+              <button type="button" class="card__btn">Saiba Mais!</button>
+            </div>
             <div class="card">
               <div class="card__icons">
                 <div class="card__icons-calendar">
