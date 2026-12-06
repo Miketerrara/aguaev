@@ -175,16 +175,16 @@ section + section {
   padding: 4rem 0;
 }
 .cards .card {
-  width: 30rem;
-  height: 48rem;
-  border-radius: 1.2rem;
+  width: 30.5rem;
+  height: 50.9rem;
+  border-radius: 1.6rem;
   background-color: #f4f4f4;
   box-shadow: 0.2rem 0.2rem 5px 0 rgba(0, 0, 0, 0.2);
   overflow: hidden;
 }
 .cards .card__img {
   width: 100%;
-  height: 24rem;
+  height: 23rem;
   object-fit: cover;
 }
 .cards .card__icons {
