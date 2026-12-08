@@ -23,6 +23,15 @@
     }
 }
 
+@mixin links-hover (){
+    a{
+        &:hover{
+            color:c.$txt-color;
+            
+        }
+    }
+}
+
 html {
     font-size: 62.5%;
     font-family: c.$ff;
@@ -39,16 +48,23 @@ a{
     @include flex;
 }
 .header{
+    position:fixed;
+    top:0;
+    left: 50%;
+    transform:translate(-50%);
+    width:100%;
     padding:1.6rem 0;
     box-sizing:border-box;
     height:7.2rem;
     background-color:c.$color;
+    z-index:1;
+    box-shadow:c.$shadow;
     &__logo{
         width:24rem;
     }
     &__nav{
         @include flex;
-        gap:4.2rem;
+        gap:8rem;
         &--btn{
             @include btn;
         }
@@ -65,6 +81,7 @@ a{
 }
 .hero{
     width:100%;
+    margin:7.3rem 0 0;
 }
 .hero-info{
     position:absolute;
@@ -73,18 +90,24 @@ a{
     max-width:64rem;
     &__title{
         font:c.$ff-principal;
-        color:c.$color;
+        color:c.$color-principal;
         text-transform:uppercase;
     }
     &__desc{
         font:c.$ff-txt;
         color:c.$color;
         margin:2rem 0;
-        max-width:60rem;
+        max-width:44rem;
+        strong{
+            font-weight:800;
+            color:c.$color-principal;
+        }
     }
     &__btn{
-        @include btn($weight:300,$bg:c.$color-principal,$bg-hover:c.$color,$color-hover:c.$txt-color);
+        @include btn($weight:800,$bg:c.$color-principal,$bg-hover:c.$color,$color-hover:c.$txt-color);
         color:c.$txt-color;
+        font-style:italic;
+        font-weight:800;
     }
 }
 section + section{
@@ -117,6 +140,7 @@ section + section{
             width:100%;
             height:23rem;
             object-fit:cover;
+            cursor:pointer;
         }
         &__icons{
             @include flex;
@@ -133,6 +157,44 @@ section + section{
             &-txt{
                 font:c.$ff-txt-nav;
                 color:c.$txt-color;
+            }
+        }
+        &__infos{
+            padding:0 2rem;
+            box-sizing:border-box;
+            &-title{
+                font:c.$h3;
+                color:c.$color-secondary;
+            }
+            &-txt{
+                font:c.$ff-txt-nav;
+                color:c.$txt-color;
+            }
+        }
+        &__btn{
+            margin:2rem;
+            @include btn($width:25rem, $height:3rem);
+            cursor: pointer;
+        }
+    }
+}
+footer{
+    background-color:c.$color-secondary;
+    .footer{
+        @include flex;
+        padding:5rem 0;
+        &__logo{
+            width:18rem;
+            height:auto;
+        }
+        &__nav{
+            @include flex;
+            gap:4rem;
+            a{
+                text-decoration:none;
+                font:c.$ff-txt-nav;
+                color:c.$color;
+
             }
         }
     }
