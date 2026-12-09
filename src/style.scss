@@ -178,13 +178,41 @@ section + section{
         }
     }
 }
+
+// artigos de blog
+
+.article{
+    position:relative;
+    width:100%;
+    height:auto;
+    margin:-24rem 0 0;
+    &__img{
+        position:relative;
+        height:111.9rem;
+        width:100%;
+        object-fit: cover;
+        z-index: -1;
+        filter:opacity(.6) blur(1px);
+    }
+    &__card{
+        position:absolute;
+        top:25vh;
+        left:50%;
+        transform:translate(-50%);
+        width:140rem;
+        height:74.8rem;
+    }
+}
+
+// rodapé
+
 footer{
     background-color:c.$color-secondary;
     .footer{
         @include flex;
         padding:5rem 0;
         &__logo{
-            width:18rem;
+            width:12rem;
             height:auto;
         }
         &__nav{
@@ -194,8 +222,21 @@ footer{
                 text-decoration:none;
                 font:c.$ff-txt-nav;
                 color:c.$color;
-
             }
+        }
+        &__social{
+            @include flex;
+            gap:2.4rem;
+            .fa-brands{
+                color:c.$color;
+                font-size:2rem;
+            }
+        }
+        &-txt{
+            font:c.$ff-txt-nav;
+            padding:.8rem 0;
+            letter-spacing:1px;
+            color:c.$color;
         }
     }
 }

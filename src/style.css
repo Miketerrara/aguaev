@@ -152,16 +152,14 @@ a {
   color: #f4f4f4;
   box-shadow: 0.2rem 0.2rem 5px 0 rgba(0, 0, 0, 0.2);
   transition: all 160ms ease-in-out;
+  color: #2D2D2D;
+  font-style: italic;
+  font-weight: 800;
 }
 .hero-info__btn:hover {
   background-color: #f4f4f4;
   color: #2D2D2D;
   box-shadow: 0.2rem 0.2rem 8px 0 rgba(0, 0, 0, 0.24);
-  font-weight: 800;
-}
-.hero-info__btn {
-  color: #2D2D2D;
-  font-style: italic;
   font-weight: 800;
 }
 
@@ -245,6 +243,7 @@ section + section {
   color: #f4f4f4;
   box-shadow: 0.2rem 0.2rem 5px 0 rgba(0, 0, 0, 0.2);
   transition: all 160ms ease-in-out;
+  cursor: pointer;
 }
 .cards .card__btn:hover {
   background-color: #B1DCF2;
@@ -252,8 +251,28 @@ section + section {
   box-shadow: 0.2rem 0.2rem 8px 0 rgba(0, 0, 0, 0.24);
   font-weight: 600;
 }
-.cards .card__btn {
-  cursor: pointer;
+
+.article {
+  position: relative;
+  width: 100%;
+  height: auto;
+  margin: -24rem 0 0;
+}
+.article__img {
+  position: relative;
+  height: 111.9rem;
+  width: 100%;
+  object-fit: cover;
+  z-index: -1;
+  filter: opacity(0.6) blur(1px);
+}
+.article__card {
+  position: absolute;
+  top: 25vh;
+  left: 50%;
+  transform: translate(-50%);
+  width: 140rem;
+  height: 74.8rem;
 }
 
 footer {
@@ -266,7 +285,7 @@ footer .footer {
   padding: 5rem 0;
 }
 footer .footer__logo {
-  width: 18rem;
+  width: 12rem;
   height: auto;
 }
 footer .footer__nav {
@@ -278,6 +297,22 @@ footer .footer__nav {
 footer .footer__nav a {
   text-decoration: none;
   font: 600 1.4rem "Poppins", sans-serif;
+  color: #f4f4f4;
+}
+footer .footer__social {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2.4rem;
+}
+footer .footer__social .fa-brands {
+  color: #f4f4f4;
+  font-size: 2rem;
+}
+footer .footer-txt {
+  font: 600 1.4rem "Poppins", sans-serif;
+  padding: 0.8rem 0;
+  letter-spacing: 1px;
   color: #f4f4f4;
 }
 
