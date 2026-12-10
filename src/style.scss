@@ -26,8 +26,10 @@
 @mixin links-hover (){
     a{
         &:hover{
-            color:c.$txt-color;
-            
+            color:c.$txt-color;            
+        }
+        &:active{
+            color:c.$color-hover;
         }
     }
 }
@@ -191,16 +193,101 @@ section + section{
         height:111.9rem;
         width:100%;
         object-fit: cover;
-        z-index: -1;
-        filter:opacity(.6) blur(1px);
+        z-index: -1;;
     }
     &__card{
         position:absolute;
         top:25vh;
         left:50%;
         transform:translate(-50%);
-        width:140rem;
+        width:136rem;
         height:74.8rem;
+        background-color: rgba(244,244,244,.1);
+        padding:4.6rem 3.2rem;
+        box-sizing:border-box;
+        border:1px solid rgba(244,244,244,.25);
+        border-radius:4.2rem;
+        box-shadow:c.$shadow-glass, inset 0 0 8px 0 rgba(255,255,255,1);
+        backdrop-filter: blur(8px);
+        &-main{
+            @include flex;
+            width:100%;
+            max-width:126rem;
+            height:62.3rem;
+            margin: 0 auto;
+            gap:4rem;
+        }
+        &-thumb{
+            position:relative;
+            &--img{
+                width:54.5rem;
+                height:62.3rem;
+                object-fit:cover;
+                object-position: 0 0;
+                border-top-right-radius:15rem;
+            }
+            &--share{
+                position:absolute;
+                bottom:0;
+                right:1rem;
+                .fa-solid{
+                    font-size:2.4rem;
+                    color:c.$color;
+                    z-index:2;
+                    background-color:c.$color-secondary;
+                    padding:2rem;
+                    border-radius:.8rem;
+                    cursor:pointer;
+                    transition:c.$transition;
+                    &:hover{
+                        transform:scale(1.03);
+                    }
+                }
+            }
+        }
+        
+    }
+    &__icon{
+        &-time{
+            font:c.$ff-txt-icon;
+            color:c.$txt-color;
+        }
+    }
+    &__title{
+        font:c.$ff-principal;
+        text-transform:uppercase;
+        color:c.$color-secondary;
+        margin-top:2rem;
+    }
+    &__txt{
+        font:c.$ff-txt;
+        color:c.$txt-color;
+        margin-top:2rem;
+        width:44.8rem;
+    }
+    &__btn{
+        @include btn   ;
+        margin-top:2rem;
+    }
+    &__chevron{
+        @include flex;
+        position:absolute;
+        top:40%;
+        left:50%;
+        transform:translate(-50%);
+        width:140rem;
+        height:5.6rem;
+        .fa-solid{
+            font-size:4.2rem;
+            color:c.$color-hover;
+            cursor:pointer;
+            transition:c.$transition;
+            &:hover{
+                transform:scale(1.04);
+                color:c.$txt-color;
+                filter:drop-shadow(.4rem .8rem 4px 0 rgba(0,0,0,.25));
+            }
+        }
     }
 }
 
