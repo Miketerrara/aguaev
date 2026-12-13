@@ -101,12 +101,6 @@ a {
   box-shadow: 0.2rem 0.2rem 5px 0 rgba(0, 0, 0, 0.2);
   transition: all 160ms ease-in-out;
 }
-.header__nav--btn:hover {
-  background-color: #B1DCF2;
-  color: #2D2D2D;
-  box-shadow: 0.2rem 0.2rem 8px 0 rgba(0, 0, 0, 0.24);
-  font-weight: 600;
-}
 .header__nav a {
   font: 600 1.4rem "Poppins", sans-serif;
   color: #2D2D2D;
@@ -152,17 +146,14 @@ a {
   color: #f4f4f4;
   box-shadow: 0.2rem 0.2rem 5px 0 rgba(0, 0, 0, 0.2);
   transition: all 160ms ease-in-out;
-}
-.hero-info__btn:hover {
-  background-color: #f4f4f4;
-  color: #2D2D2D;
-  box-shadow: 0.2rem 0.2rem 8px 0 rgba(0, 0, 0, 0.24);
-  font-weight: 800;
-}
-.hero-info__btn {
   color: #2D2D2D;
   font-style: italic;
   font-weight: 800;
+}
+.hero-info__btn:hover {
+  background-color: #B1DCF2;
+  color: #2D2D2D;
+  box-shadow: 0.2rem 0.2rem 8px 0 rgba(0, 0, 0, 0.24);
 }
 
 section + section {
@@ -245,14 +236,6 @@ section + section {
   color: #f4f4f4;
   box-shadow: 0.2rem 0.2rem 5px 0 rgba(0, 0, 0, 0.2);
   transition: all 160ms ease-in-out;
-}
-.cards .card__btn:hover {
-  background-color: #B1DCF2;
-  color: #2D2D2D;
-  box-shadow: 0.2rem 0.2rem 8px 0 rgba(0, 0, 0, 0.24);
-  font-weight: 600;
-}
-.cards .card__btn {
   cursor: pointer;
 }
 
@@ -322,6 +305,14 @@ section + section {
 .article__card-thumb--share .fa-solid:hover {
   transform: scale(1.03);
 }
+.article__card--next {
+  position: relative;
+  width: 4.2rem;
+  height: 62rem;
+  background-blend-mode: hue;
+  object-fit: cover;
+  filter: grayscale(90%);
+}
 .article__icon-time {
   font: 400 1.6rem "Poppins", sans-serif;
   color: #2D2D2D;
@@ -347,14 +338,6 @@ section + section {
   color: #f4f4f4;
   box-shadow: 0.2rem 0.2rem 5px 0 rgba(0, 0, 0, 0.2);
   transition: all 160ms ease-in-out;
-}
-.article__btn:hover {
-  background-color: #B1DCF2;
-  color: #2D2D2D;
-  box-shadow: 0.2rem 0.2rem 8px 0 rgba(0, 0, 0, 0.24);
-  font-weight: 600;
-}
-.article__btn {
   margin-top: 2rem;
 }
 .article__chevron {
@@ -378,6 +361,90 @@ section + section {
   transform: scale(1.04);
   color: #2D2D2D;
   filter: drop-shadow(0.4rem 0.8rem 4px 0 rgba(0, 0, 0, 0.25));
+}
+
+.form {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2.4rem;
+}
+.form__info {
+  flex: 1 1 65rem;
+}
+.form__info .title {
+  font: 800 6.4rem/6.8rem "Poppins", sans-serif;
+}
+.form__options {
+  margin: 2rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.form__options--btn, .form__options--btn-active {
+  font: 800 1.6rem "Poppins", sans-serif;
+  width: 18rem;
+  height: 5.6rem;
+  border: 1px solid #f4f4f4;
+  border-radius: 8rem;
+  background-color: #B1DCF2;
+  color: #1a5573;
+  box-shadow: 0.2rem 0.2rem 5px 0 rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: all 0.2s ease-in;
+}
+.form__options--btn:hover, .form__options--btn-active:hover {
+  transform: scale(1.03);
+}
+.form__options--btn-active {
+  background-color: #1a5573;
+  color: #B1DCF2;
+}
+.form__fill {
+  flex: 1 1 63rem;
+  background-color: #1a5573;
+  padding: 4.8rem 4rem;
+  height: 52rem;
+  box-sizing: border-box;
+  border-radius: 0.8rem;
+}
+.form__fill label {
+  font: 400 1.2rem "Poppins", sans-serif;
+  color: #f4f4f4;
+}
+.form__fill input, .form__fill textarea {
+  padding: 0.4rem 1rem;
+  border-radius: 0.3rem;
+  border: none;
+  box-sizing: border-box;
+  margin-bottom: 2rem;
+  margin-top: 0.4rem;
+}
+.form__fill input::placeholder, .form__fill textarea::placeholder {
+  color: rgba(26, 85, 115, 0.8);
+  font: 400 1.2rem "Poppins", sans-serif;
+}
+.form__fill input:focus, .form__fill textarea:focus {
+  outline: 3px solid #B1DCF2;
+  box-shadow: 0.2rem 0.2rem 5px 0 rgba(0, 0, 0, 0.2);
+}
+.form__fill input[type=submit], .form__fill textarea[type=submit] {
+  background: #B1DCF2;
+  border-radius: 0.8rem;
+  border: none;
+  width: 24rem;
+  height: 4.4rem;
+  color: #2D2D2D;
+  box-shadow: 0.2rem 0.2rem 5px 0 rgba(0, 0, 0, 0.2);
+  transition: all 160ms ease-in-out;
+  cursor: pointer;
+}
+.form__fill input[type=submit]:hover, .form__fill textarea[type=submit]:hover {
+  transform: scale(1.012);
+  box-shadow: 0.2rem 0.2rem 8px 0 rgba(0, 0, 0, 0.24);
+}
+.form__fill label, .form__fill input, .form__fill textarea {
+  width: 100%;
 }
 
 footer {
