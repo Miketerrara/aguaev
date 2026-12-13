@@ -22,9 +22,33 @@
             <li><a href="#contato">Contato</a></li>
             <li><a href="#denuncia"><button class="header__nav--btn">Canal de Denúncia</button></a></li>
           </ul>
+          <button type="button" class="header__nav-mobile">
+            <i class="fa-solid fa-bars"></i>
+          </button>
         </nav>
       </div>
     </header>
+    <div class="header__mobile--active">
+      <i class="fa-solid fa-xmark"></i>
+      <ul class="header__mobile--nav">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Calendário de Lutas</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <hr width="90%">
+        <li><a href="#denuncia"><button class="header__nav--btn">Canal de Denúncia</button></a></li>
+        <li>
+          <a href="http://" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="http://" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-square-facebook"></i>
+          </a>
+          <a href="http://" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-tiktok"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
     <body>
       <section>
         <div class="container flex">
@@ -111,20 +135,44 @@
               </div>
               <p class="txt">
                 Aconteceu algo com você ou com a sua comunidade por má gestão ou trabalho da distribuidora BRK? Presta serviço, ou trabalha para a BRK e quer denunciar, de maneira completamente anônima o ocorrido para a gente? 
-                <br>
-                Então preencha o formulário ao lado que nós lutaremos para que a BRK seja notificada e comunique alguma solução para esta situação.
+              </p>
+              <p class="txt">
+                Então, preencha o formulário ao lado que nós lutaremos para que a BRK seja notificada e comunique alguma solução para esta situação.
               </p>
             </div>
-            <form action="" method="post" class="form__fill">
-              <fieldset>
+            <form action="https://formsubmit.co/13aad07311774b72b1250e91a27d6d93" method="post" class="form__fill">
+              <h2 for="fullname" class="form__fill-title">Preencha o formulário de denúncia</label>
+              <fieldset class="denuncia">
                 <label for="fullname">Nome completo</label>
-                <input type="text" name="fullname" id="nome" placeholder="Nome Completo">
+                <input type="text" name="fullname" id="fullname" placeholder="Nome Completo" required>
                 <label for="cellphone">Telefone</label>
-                <input type="tel" name="telefone" id="telefone" placeholder="(19) 99999.9999">
+                <input type="tel" name="telefone" id="telefone" placeholder="(19) 99999.9999" required>
                 <label for="email">E-mail</label>
-                <input type="email" name="email" id="email" placeholder="contato@seuemail.com.br">
+                <input type="email" name="email" id="email" placeholder="contato@seuemail.com.br" required>
                 <label for="situation">Ocorrido</label>
-                <textarea name="ocorrido" id="ocorrido" placeholder="Escreva resumidamente o que ocorreu..."></textarea>
+                <input type="hidden" name="_next" value="https://aguaev.com.br/">
+                <input type="hidden" name="_subject" value="💥Uma denúncia foi feita!💥">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="text" name="_honey" style="display:none">
+                <textarea name="ocorrido" id="ocorrido" placeholder="Escreva resumidamente o que ocorreu..." rows="4"></textarea>
+                <input type="submit" value="Enviar">
+              </fieldset>
+              <fieldset class="doacao">
+                
+              </fieldset>
+              <fieldset class="colaboracao">
+                <label for="fullname">Nome completo</label>
+                <input type="text" name="fullname" id="fullname" placeholder="Nome Completo" required>
+                <label for="cellphone">Telefone</label>
+                <input type="tel" name="telefone" id="telefone" placeholder="(19) 99999.9999" required>
+                <label for="email">E-mail</label>
+                <input type="email" name="email" id="email" placeholder="contato@seuemail.com.br" required>
+                <label for="situation">Ocorrido</label>
+                <textarea name="ocorrido" id="ocorrido" placeholder="Escreva resumidamente o que ocorreu..." rows="4"></textarea>
+                <input type="hidden" name="_next" value="https://aguaev.com.br/">
+                <input type="hidden" name="_subject" value="Querem entrar pro time!">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="text" name="_honey" style="display:none">
                 <input type="submit" value="Enviar">
               </fieldset>
             </form>
