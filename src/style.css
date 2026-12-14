@@ -66,7 +66,7 @@ a {
   .container {
     padding: 0 2rem;
     box-sizing: border-box;
-    width: 100%;
+    max-width: 100%;
   }
 }
 
@@ -220,6 +220,20 @@ a {
   color: #2D2D2D;
   box-shadow: 0.2rem 0.2rem 8px 0 rgba(0, 0, 0, 0.24);
 }
+@media screen and (max-width: 1280px) {
+  .hero-info {
+    width: 90%;
+    top: 20vh;
+  }
+  .hero-info__btn {
+    width: 36rem;
+    border-radius: 2.8rem;
+    height: 6rem;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    margin-top: 2rem;
+  }
+}
 
 section + section {
   padding: 8rem 0;
@@ -229,12 +243,14 @@ section + section {
   font: 900 4rem/4rem "Poppins", sans-serif;
   color: #1a5573;
   text-transform: uppercase;
+  text-align: left;
 }
 
 .txt {
   margin-top: 1.2rem;
   font: 200 2rem/3.2rem "Poppins", sans-serif;
   color: #2D2D2D;
+  text-align: left;
 }
 
 .cards {
@@ -307,6 +323,47 @@ section + section {
   transition: all 160ms ease-in-out;
   cursor: pointer;
 }
+@media screen and (max-width: 1280px) {
+  .cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+  }
+  .cards .card {
+    width: 100%;
+    height: 56rem;
+  }
+  .cards .card__img {
+    height: 24rem;
+  }
+  .cards .card__icons .fa-regular {
+    font-size: 2.4rem;
+  }
+  .cards .card__icons-txt {
+    font: 400 1.6rem "Poppins", sans-serif;
+  }
+  .cards .card__infos-title {
+    font: 900 3.2rem/3.6rem "Poppins", sans-serif;
+  }
+  .cards .card__infos-txt {
+    font: 400 1.6rem "Poppins", sans-serif;
+    margin-top: 2rem;
+  }
+  .cards .card__btn {
+    background: #1a5573;
+    border-radius: 0.8rem;
+    border: none;
+    width: calc(100% - 4rem);
+    height: 5.2rem;
+    color: #f4f4f4;
+    box-shadow: 0.2rem 0.2rem 5px 0 rgba(0, 0, 0, 0.2);
+    transition: all 160ms ease-in-out;
+    border-radius: 2rem;
+    font: 800 1.6rem "Poppins", sans-serif;
+    text-transform: uppercase;
+  }
+}
 
 .article {
   position: relative;
@@ -358,6 +415,7 @@ section + section {
   border-top-right-radius: 15rem;
 }
 .article__card-thumb--share {
+  display: block;
   position: absolute;
   bottom: 0;
   right: 1rem;
@@ -376,6 +434,7 @@ section + section {
   transform: scale(1.03);
 }
 .article__card--next {
+  display: block;
   position: relative;
   width: 4.2rem;
   height: 62rem;
@@ -433,6 +492,67 @@ section + section {
   color: #2D2D2D;
   filter: drop-shadow(0.4rem 0.8rem 4px 0 rgba(0, 0, 0, 0.25));
 }
+@media screen and (max-width: 1280px) {
+  .article__img {
+    height: 96rem;
+  }
+  .article__card {
+    width: calc(100% - 4rem);
+    height: 76rem;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 2rem;
+  }
+  .article__card-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    height: 32rem;
+    gap: 1rem;
+  }
+  .article__card-thumb {
+    position: relative;
+  }
+  .article__card-thumb--img {
+    width: 40rem;
+    height: 36rem;
+    border-top-right-radius: 0rem;
+  }
+  .article__card-thumb--share {
+    display: none;
+  }
+  .article__card--next {
+    display: none;
+  }
+  .article__card--info {
+    padding: 0 2rem;
+    box-sizing: border-box;
+  }
+  .article__icon-time {
+    font: 400 1.2rem "Poppins", sans-serif;
+  }
+  .article__title {
+    font: 900 3.2rem/3.6rem "Poppins", sans-serif;
+    margin-top: 1rem;
+  }
+  .article__txt {
+    font: 400 1.6rem "Poppins", sans-serif;
+    margin-top: 1rem;
+    width: 100%;
+  }
+  .article__btn {
+    background: #1a5573;
+    border-radius: 0.8rem;
+    border: none;
+    width: 100%;
+    height: 5.2rem;
+    color: #f4f4f4;
+    box-shadow: 0.2rem 0.2rem 5px 0 rgba(0, 0, 0, 0.2);
+    transition: all 160ms ease-in-out;
+    margin-top: 1.2rem;
+  }
+}
 
 .form {
   display: flex;
@@ -453,6 +573,7 @@ section + section {
   justify-content: space-between;
   align-items: center;
   flex-direction: row;
+  gap: 0;
 }
 .form__options--btn, .form__options--btn-active {
   font: 800 1.6rem "Poppins", sans-serif;
@@ -522,6 +643,63 @@ section + section {
 .form__fill label, .form__fill input, .form__fill textarea {
   width: 100%;
 }
+@media screen and (max-width: 1280px) {
+  .form {
+    flex-direction: column;
+    gap: 0;
+  }
+  .form__info {
+    flex: 1 1 100%;
+  }
+  .form__info .title {
+    font: 900 3.2rem/3.6rem "Poppins", sans-serif;
+  }
+  .form__info {
+    margin-bottom: 2rem;
+  }
+  .form__options {
+    margin: 2rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .form__options--btn, .form__options--btn-active {
+    font: 800 1.6rem "Poppins", sans-serif;
+    width: 100%;
+  }
+  .form__fill {
+    flex: 1 1 100%;
+    padding: 3.6rem 2rem;
+    height: 52rem;
+  }
+  .form__fill-title {
+    font-size: 2.8rem;
+  }
+  .form__fill label {
+    font: 400 1.6rem "Poppins", sans-serif;
+  }
+  .form__fill input, .form__fill textarea {
+    padding: 1.2rem 1rem;
+  }
+  .form__fill input:focus, .form__fill textarea:focus {
+    outline: 1px solid #B1DCF2;
+  }
+  .form__fill input[type=submit], .form__fill textarea[type=submit] {
+    background: #B1DCF2;
+    border-radius: 0.8rem;
+    border: none;
+    width: 100%;
+    height: 4.4rem;
+    color: #2D2D2D;
+    box-shadow: 0.2rem 0.2rem 5px 0 rgba(0, 0, 0, 0.2);
+    transition: all 160ms ease-in-out;
+  }
+  .form__fill label, .form__fill input, .form__fill textarea {
+    width: 100%;
+  }
+}
 
 .form__fill-title {
   font: 800 2.4rem/2.4rem "Poppins", sans-serif;
@@ -541,6 +719,14 @@ section + section {
   display: none;
 }
 
+@media screen and (max-width: 1280px) {
+  .title, .txt {
+    text-align: center;
+  }
+  .title {
+    font: 900 5.6rem/5.6rem "Poppins", sans-serif;
+  }
+}
 footer {
   background-color: #1a5573;
 }
