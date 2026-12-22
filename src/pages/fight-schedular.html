@@ -2,8 +2,8 @@
 <html lang="pt-br">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="public/logo.svg" />
-    <link rel="stylesheet" href="src/style.css">
+    <link rel="icon" type="image/svg+xml" href="../../public/logo.svg" />
+    <link rel="stylesheet" href="../style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
@@ -14,13 +14,13 @@
   <body>
     <header class="header">
       <div class="container flex">
-        <img src="public/logo-horizontal.svg" alt="Agua e Vida" class="header__logo" />
+        <img src="../../public/logo-horizontal.svg" alt="Agua e Vida" class="header__logo" />
         <nav>
           <ul class="header__nav">
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#servicos">Calendário de Lutas</a></li>
-            <li><a href="#contato">Contato</a></li>
-            <li><a href="#denuncia"><button class="header__nav--btn">Canal de Denúncia</button></a></li>
+            <li><a href="about.html">Sobre</a></li>
+            <li><a href="fight-schedular.html">Calendário de Lutas</a></li>
+            <li><a href="contact.html">Contato</a></li>
+            <li><a href="denuncia.html"><button class="header__nav--btn">Canal de Denúncia</button></a></li>
           </ul>
           <button type="button" class="header__nav-mobile">
             <i class="fa-solid fa-bars"></i>
@@ -31,19 +31,19 @@
     <div class="header__mobile">
       <i class="fa-solid fa-xmark"></i>
       <ul class="header__mobile--nav">
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#servicos">Calendário de Lutas</a></li>
-        <li><a href="#contato">Contato</a></li>
+        <li><a href="about.html">Sobre</a></li>
+        <li><a href="fight-schedular.html">Calendário de Lutas</a></li>
+        <li><a href="contact.html">Contato</a></li>
         <hr width="90%">
-        <li><a href="#denuncia"><button class="header__nav--btn">Canal de Denúncia</button></a></li>
+        <li><a href="denuncia.html"><button class="header__nav--btn">Canal de Denúncia</button></a></li>
         <li>
-          <a href="http://" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.instagram.com/agua.ev/" target="_blank" rel="noopener noreferrer">
             <i class="fa-brands fa-instagram"></i>
           </a>
-          <a href="http://" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.facebook.com/share/16XTrienpXj/" target="_blank" rel="noopener noreferrer">
             <i class="fa-brands fa-square-facebook"></i>
           </a>
-          <a href="http://" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.tiktok.com/@aguaev" target="_blank" rel="noopener noreferrer">
             <i class="fa-brands fa-tiktok"></i>
           </a>
         </li>
@@ -55,13 +55,13 @@
           <div class="hero-info">
             <h1 class="hero-info__title">Reajuste abusivo da brk</h1>
             <p class="hero-info__desc">Um reajuste de 22,03% enquanto bairros ficam sem água<strong> Você também não acha isso justo? Junte-se a luta!</strong></p>
-            <button type="button" class="hero-info__btn">Quero participar desta luta!</button>
+            <a href="contact.html" target="_self" rel="noopener noreferrer"><button type="button" class="hero-info__btn">Quero participar desta luta!</button></a>
           </div>
         </div>
         <picture>
-          <source media="(min-width: 960px)" srcset="src/assets/banner-rotativo.png">
-          <source media="(min-width:320px)" srcset="src/assets/banner-rotativo-380x650px.webp">
-          <img src="src/assets/banner-rotativo.png" alt="banner rotativo" class="hero">
+          <source media="(min-width: 960px)" srcset="../assets/banner-rotativo.png">
+          <source media="(min-width:320px)" srcset="../assets/banner-rotativo-380x650px.webp">
+          <img src="../assets/banner-rotativo.png" alt="banner rotativo" class="hero">
         </picture>
       </section>
       <!-- calendário de lutas -->
@@ -71,7 +71,7 @@
           <p class="txt">Fique por dentro de nossas reuniões</p>
           <div class="cards">
             <div class="card">
-              <img src="src/assets/13167.jpg" alt="" srcset="" class="card__img">
+              <img src="../assets/13167.jpg" alt="" srcset="" class="card__img">
               <div class="card__icons">
                 <div class="card__icons-calendar">
                   <i class="fa-regular fa-calendar"></i>
@@ -91,14 +91,14 @@
         </div>
       </section>
       <section class="article">
-        <img src="src/assets/swimming-pool-wat-1.webp" alt="textura de fundo" class="article__img">
+        <img src="../assets/swimming-pool-wat-1.webp" alt="textura de fundo" class="article__img">
         
         <!--Matéria dentro do artigo-->
         <div class="article__card">
           <div class="article__card-main">
             <!--imagem do blog-->
             <div class="article__card-thumb">
-              <img src="src/assets/labs-cantil.webp" alt="imagem manchete, mulher segurando um instrumento de laboratório" class="article__card-thumb--img">
+              <img src="../assets/labs-cantil.webp" alt="imagem manchete, mulher segurando um instrumento de laboratório" class="article__card-thumb--img">
               <div class="article__card-thumb--share">
                 <i class="fa-solid fa-share-nodes"></i>
               </div>
@@ -112,7 +112,7 @@
               <p class="article__txt">Uma análise da ARES-PCJ confirmou vestígios de bactérias advindas de dejetos humanos na água das torneiras de Sumaré. A distribuidora BRK, mesmo após 40 dias, da publicação desta notícia, não fez nenhuma mudança para solucionar este problema...</p>
               <button type="button" class="article__btn">Leia na Integra</button>
             </div>
-            <img src="src/assets/female-washing-hands.webp" alt="próxima matéria" class="article__card--next">
+            <img src="../assets/female-washing-hands.webp" alt="próxima matéria" class="article__card--next">
           </div>
           <div class="article__card-pages"></div>
         </div>
@@ -129,7 +129,7 @@
                 O que você deseja fazer para mudar isso?
               </h2>
               <div class="form__options">
-                <button class="form__options--btn-active">Denúncia</button>
+                <button class="form__options--btn">Denúncia</button>
                 <button class="form__options--btn">Colaboração</button>
                 <button class="form__options--btn">Doação</button>
               </div>
@@ -142,7 +142,7 @@
             </div>
             <form action="https://formsubmit.co/13aad07311774b72b1250e91a27d6d93" method="post" class="form__fill">
               <h2 for="fullname" class="form__fill-title">Preencha o formulário de denúncia</label>
-              <fieldset class="denuncia">
+              <fieldset class="form__fields">
                 <label for="fullname">Nome completo</label>
                 <input type="text" name="fullname" id="fullname" placeholder="Nome Completo" required>
                 <label for="cellphone">Telefone</label>
@@ -157,10 +157,10 @@
                 <textarea name="ocorrido" id="ocorrido" placeholder="Escreva resumidamente o que ocorreu..." rows="4"></textarea>
                 <input type="submit" value="Enviar">
               </fieldset>
-              <fieldset class="doacao">
+              <fieldset class="form__fields">
                 
               </fieldset>
-              <fieldset class="colaboracao">
+              <fieldset class="form__fields">
                 <label for="fullname">Nome completo</label>
                 <input type="text" name="fullname" id="fullname" placeholder="Nome Completo" required>
                 <label for="cellphone">Telefone</label>
@@ -183,23 +183,23 @@
     <footer>
       <div class="container">
         <div class="footer">
-          <img src="src/assets/símbolo-negativo.svg" alt="" srcset="" class="footer__logo">
+          <img src="../assets/símbolo-negativo.svg" alt="" srcset="" class="footer__logo">
           <ul class="footer__nav">
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#luta">Calendário de lutas</a></li>
-            <li><a href="#contato">Contato</a></li>
-            <li><a href="#denuncia">Canal de Denúncia</a></li>
+            <li><a href="about.html">Sobre</a></li>
+            <li><a href="fight-schedular.html">Calendário de lutas</a></li>
+            <li><a href="contact.html">Contato</a></li>
+            <li><a href="denuncia.html">Canal de Denúncia</a></li>
           </ul>
           <div class="footer__social">
-            <i class="fa-brands fa-instagram"></i>
-            <i class="fa-brands fa-square-facebook"></i>
-            <i class="fa-brands fa-tiktok"></i>
+            <a href="https://www.instagram.com/agua.ev/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/16XTrienpXj/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-square-facebook"></i></a>
+            <a href="https://www.tiktok.com/@aguaev" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-tiktok"></i></a>
           </div>
         </div>
         <hr>
         <p class="footer-txt">© 2026 - Todos os direitos reservados</p>
       </div>
     </footer>
-    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="../main.js"></script>
   </body>
 </html>
