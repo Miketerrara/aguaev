@@ -48,7 +48,6 @@ a{
     @media screen and (max-width:1280px) {
         padding: 0 2rem;
         box-sizing: border-box;
-        max-width:100%;
     }
 }
 .flex{
@@ -104,11 +103,31 @@ a{
             color:c.$color-secondary;
         }
         &__mobile{
+            display:block;
             position:fixed;
+            left:0;
+            width:100%;
+            height:100%;
+            background-color:rgba(244,244,244,.95);
+            z-index:1;
             top:-1000px;
+            transition: c.$transition-nav;
+            .header__mobile--nav{
+                position:relative;
+                top:50%;
+                left:50%;
+                transform:translate(-50%, -50%);
+                @include flex($direction:column);
+                gap:3.2rem;
+                a{
+                    font:c.$ff-btn;
+                    text-transform:uppercase;
+                    color:c.$txt-color;
+                }
+            }
         }
         &__mobile--active{
-            display:block;
+            transition:c.$transition-nav;
             position:fixed;
             top:0;
             left:0;
@@ -123,19 +142,7 @@ a{
                 font-size:2rem;
                 color:c.$txt-color;
             }
-            .header__mobile--nav{
-                position:relative;
-                top:50%;
-                left:50%;
-                transform:translate(-50%, -50%);
-                @include flex($direction:column);
-                gap:3.2rem;
-                a{
-                    font:c.$ff-btn;
-                    text-transform:uppercase;
-                    color:c.$txt-color;
-                }
-            }
+            
         }
     }
 }
@@ -175,6 +182,9 @@ a{
     @media screen and (max-width:1280px){
         width:90%;
         top:20vh;
+        &__title{
+            font:900 6/6rem c.$ff;
+        }
         &__btn{
             width:36rem;
             border-radius:2.8rem;
@@ -460,6 +470,9 @@ section + section{
             @include btn($width:100%, $height:5.2rem);
             margin-top:1.2rem;
         }
+        &__chevron{
+            display:none;
+        }
     }
 }
 // formulário
@@ -593,14 +606,11 @@ section + section{
     color:c.$color;
     text-transform: uppercase;
 }
-.denuncia{
+.form__fields{
+    display:none;
+}
+.form__fields--active{
     display:block;
-}
-.doacao{
-    display:none;
-}
-.colaboracao{
-    display:none;
 }
 
 @media screen and (max-width:1280px){
@@ -644,6 +654,20 @@ footer{
             padding:.8rem 0;
             letter-spacing:1px;
             color:c.$color;
+        }
+    }
+    @media screen and (max-width:1280px){
+        .footer{
+            flex-direction:column;
+            &__nav{
+                flex-direction:column;
+                margin:4rem 0;
+                gap:3.2rem;
+            }
+            &-txt{
+                text-align:center;
+                padding-bottom:3.2rem;
+            }
         }
     }
 }

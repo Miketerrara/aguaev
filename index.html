@@ -17,10 +17,10 @@
         <img src="public/logo-horizontal.svg" alt="Agua e Vida" class="header__logo" />
         <nav>
           <ul class="header__nav">
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#servicos">Calendário de Lutas</a></li>
-            <li><a href="#contato">Contato</a></li>
-            <li><a href="#denuncia"><button class="header__nav--btn">Canal de Denúncia</button></a></li>
+            <li><a href="src/pages/about.html">Sobre</a></li>
+            <li><a href="src/pages/fight-schedular.html">Calendário de Lutas</a></li>
+            <li><a href="src/pages/contact.html">Contato</a></li>
+            <li><a href="src/pages/denuncia.html"><button class="header__nav--btn">Canal de Denúncia</button></a></li>
           </ul>
           <button type="button" class="header__nav-mobile">
             <i class="fa-solid fa-bars"></i>
@@ -31,11 +31,11 @@
     <div class="header__mobile">
       <i class="fa-solid fa-xmark"></i>
       <ul class="header__mobile--nav">
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#servicos">Calendário de Lutas</a></li>
-        <li><a href="#contato">Contato</a></li>
+        <li><a href="src/pages/about.html">Sobre</a></li>
+        <li><a href="src/pages/fight-schedular.html">Calendário de Lutas</a></li>
+        <li><a href="src/pages/contact.html">Contato</a></li>
         <hr width="90%">
-        <li><a href="#denuncia"><button class="header__nav--btn">Canal de Denúncia</button></a></li>
+        <li><a href="src/pages/denuncia.html"><button class="header__nav--btn">Canal de Denúncia</button></a></li>
         <li>
           <a href="http://" target="_blank" rel="noopener noreferrer">
             <i class="fa-brands fa-instagram"></i>
@@ -129,7 +129,7 @@
                 O que você deseja fazer para mudar isso?
               </h2>
               <div class="form__options">
-                <button class="form__options--btn-active">Denúncia</button>
+                <button class="form__options--btn">Denúncia</button>
                 <button class="form__options--btn">Colaboração</button>
                 <button class="form__options--btn">Doação</button>
               </div>
@@ -142,7 +142,7 @@
             </div>
             <form action="https://formsubmit.co/13aad07311774b72b1250e91a27d6d93" method="post" class="form__fill">
               <h2 for="fullname" class="form__fill-title">Preencha o formulário de denúncia</label>
-              <fieldset class="denuncia">
+              <fieldset class="form__fields--active">
                 <label for="fullname">Nome completo</label>
                 <input type="text" name="fullname" id="fullname" placeholder="Nome Completo" required>
                 <label for="cellphone">Telefone</label>
@@ -157,10 +157,10 @@
                 <textarea name="ocorrido" id="ocorrido" placeholder="Escreva resumidamente o que ocorreu..." rows="4"></textarea>
                 <input type="submit" value="Enviar">
               </fieldset>
-              <fieldset class="doacao">
+              <fieldset class="form__fields">
                 
               </fieldset>
-              <fieldset class="colaboracao">
+              <fieldset class="form__fields">
                 <label for="fullname">Nome completo</label>
                 <input type="text" name="fullname" id="fullname" placeholder="Nome Completo" required>
                 <label for="cellphone">Telefone</label>
